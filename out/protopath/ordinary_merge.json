@@ -1,0 +1,87 @@
+{
+  "after_digest": "43ccf2a4b1c65a199076e96275623af138bfdd5d0907fcc8daadca05f4993c39",
+  "before_digest": "e7aa511f407d85adcb4e2fbcafc0fbbc865a16036036cfe9d6dcf641f81f488d",
+  "change_plan": [
+    {
+      "effects": [
+        {
+          "effect": "node_replaced",
+          "path": "flags.beta"
+        },
+        {
+          "effect": "node_created",
+          "path": "flags.rollout"
+        }
+      ],
+      "op": "merge",
+      "path": "flags"
+    },
+    {
+      "effects": [
+        {
+          "effect": "node_created",
+          "path": "users[0].profile.language"
+        }
+      ],
+      "op": "set",
+      "path": "users[0].profile.language"
+    },
+    {
+      "effects": [
+        {
+          "effect": "node_replaced",
+          "path": "users[0].role"
+        },
+        {
+          "effect": "node_created",
+          "path": "users[1].profile"
+        },
+        {
+          "effect": "node_created",
+          "path": "users[2]"
+        }
+      ],
+      "op": "merge",
+      "path": "users"
+    },
+    {
+      "effects": [
+        {
+          "effect": "node_created",
+          "path": "safe_labels[2]"
+        }
+      ],
+      "op": "set",
+      "path": "safe_labels[2]"
+    },
+    {
+      "effects": [
+        {
+          "effect": "node_created",
+          "path": "safe_note"
+        }
+      ],
+      "op": "set",
+      "path": "safe_note"
+    }
+  ],
+  "error": null,
+  "node_budget": {
+    "new_limit": 2000,
+    "new_nodes": 13,
+    "new_within_budget": true,
+    "parsed_limit": 5000,
+    "parsed_nodes": 24,
+    "parsed_within_budget": true,
+    "unit": "json_value_nodes"
+  },
+  "normalized_paths": [
+    "flags",
+    "users[0].profile.language",
+    "users",
+    "safe_labels[2]",
+    "safe_note"
+  ],
+  "rejected_segment": null,
+  "status": "accepted"
+}

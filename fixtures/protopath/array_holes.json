@@ -1,0 +1,14 @@
+[
+  {
+    "op": "set",
+    "path": "slots[2]",
+    "value": {
+      "filled": true
+    }
+  },
+  {
+    "op": "set",
+    "path": "slots[4]",
+    "value": "tail"
+  }
+]

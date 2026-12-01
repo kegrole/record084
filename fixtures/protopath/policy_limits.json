@@ -1,0 +1,6 @@
+{
+  "max_array_index": 32,
+  "max_path_depth": 8,
+  "new_node_budget": 80,
+  "parsed_node_budget": 200
+}

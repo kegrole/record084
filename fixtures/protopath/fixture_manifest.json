@@ -1,0 +1,17 @@
+{
+  "base_digest": "e7aa511f407d85adcb4e2fbcafc0fbbc865a16036036cfe9d6dcf641f81f488d",
+  "encoding": "utf-8",
+  "files": [
+    "alias_mutation.json",
+    "alias_object.json",
+    "array_holes.json",
+    "constructor_chain.json",
+    "escaped_key.json",
+    "negative_index.json",
+    "object.json",
+    "ordinary_merge.json",
+    "over_depth.json",
+    "policy_limits.json"
+  ],
+  "json_digest": "sha256 of json.dumps(sort_keys=True, separators=(',', ':'))"
+}

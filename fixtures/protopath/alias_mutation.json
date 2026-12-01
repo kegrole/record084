@@ -1,0 +1,12 @@
+[
+  {
+    "op": "set",
+    "path": "a.kind",
+    "value": "changed"
+  },
+  {
+    "op": "set",
+    "path": "b.mirror.value",
+    "value": 42
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {
+    "op": "set",
+    "path": "users[-1].role",
+    "value": "owner"
+  }
+]

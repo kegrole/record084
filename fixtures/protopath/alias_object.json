@@ -1,0 +1,13 @@
+{
+  "a": {
+    "kind": "shared",
+    "value": 1
+  },
+  "b": {
+    "mirror": {
+      "kind": "shared",
+      "value": 1
+    }
+  },
+  "untouched": true
+}

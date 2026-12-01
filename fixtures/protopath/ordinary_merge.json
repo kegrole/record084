@@ -1,0 +1,43 @@
+[
+  {
+    "op": "merge",
+    "path": "flags",
+    "value": {
+      "beta": true,
+      "rollout": "stable"
+    }
+  },
+  {
+    "op": "set",
+    "path": "users[0].profile.language",
+    "value": "zh-CN"
+  },
+  {
+    "op": "merge",
+    "path": "users",
+    "value": [
+      {
+        "role": "admin"
+      },
+      {
+        "profile": {
+          "team": "platform"
+        }
+      },
+      {
+        "id": 3,
+        "role": "viewer"
+      }
+    ]
+  },
+  {
+    "op": "set",
+    "path": "safe_labels[2]",
+    "value": "gamma"
+  },
+  {
+    "op": "set",
+    "path": "safe_note",
+    "value": "the token __proto__ is harmless inside a string value"
+  }
+]

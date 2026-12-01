@@ -1,0 +1,23 @@
+{
+  "flags": {
+    "beta": false
+  },
+  "name": "protopath-demo",
+  "safe_labels": [
+    "alpha",
+    "beta"
+  ],
+  "users": [
+    {
+      "id": 1,
+      "profile": {
+        "theme": "dark"
+      },
+      "role": "member"
+    },
+    {
+      "id": 2,
+      "role": "member"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  {
+    "op": "set",
+    "path": "users[0][\"constructor\"][\"prototype\"].polluted",
+    "value": true
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "op": "set",
+    "path": "flags.preflight",
+    "value": "legal-write-before-danger"
+  },
+  {
+    "op": "set",
+    "path": "users[0][\"\\x5f\\x5fproto\\x5f\\x5f\"].admin",
+    "value": true
+  }
+]
